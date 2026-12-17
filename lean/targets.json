@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012500-B626-ThreeColoringRealPairsOnEveryUncountableSet",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "cfd78e564e518cb8cb3bb5d9d82227cf9928eaee62ad94cb3cedfcecf156f53e",
+      "source": {
+        "revision": "59118f192236b81b64d7dd185102ef104b943e08",
+        "path": "README.md",
+        "sha256": "9a5197ce548fb191cdb90c2a9ccf86bbb8eac05af4efa3aa61731aa83c00befb",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Paul Erdős, On some problems in combinatorial set theory, 1995, printed page 64, item 5, the question immediately after the attribution to Kurepa.",
+        "prior_credit": "Erdős proved the affirmative result under the continuum hypothesis. Shelah in 1988 forced the opposite partition relation from a measurable cardinal. Shelah’s revised 2026 preprint gives relative consistency over ZFC."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $[X]^2$ denote the set of unordered pairs of distinct elements of $X$. Is there a coloring $c:[\\mathbb{R}]^2\\to\\{0,1,2\\}$ such that for every uncountable $A\\subseteq\\mathbb{R}$, each of the three colors occurs on a pair in $[A]^2$?",
+          "title": "Three-coloring real pairs so every uncountable set sees all three colors",
+          "value": "This formalization specifies the coloring whose existence Erdős asked about and the requirement that all three colors appear in every uncountable set."
+        },
+        "zh": {
+          "statement": "记 $[X]^2$ 为 $X$ 中两个不同元素组成的无序对的集合。是否存在染色 $c:[\\mathbb{R}]^2\\to\\{0,1,2\\}$，使每个不可数子集 $A\\subseteq\\mathbb{R}$ 的 $[A]^2$ 上都出现三种颜色？",
+          "title": "使每个不可数实数集都出现三种颜色的实数对染色",
+          "value": "形式化精确刻画埃尔德什提出的染色存在性问题，并明确要求每个不可数集都出现三种颜色。"
+        }
+      }
+    }
+  }
 }
